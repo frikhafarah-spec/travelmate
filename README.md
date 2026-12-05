@@ -2,7 +2,7 @@
 
 Application mobile Flutter de guide de voyage : découvrir des destinations, les filtrer par catégorie, gérer ses favoris par gestes et ouvrir le lieu dans l'application de cartes.
 
-Projet réalisé individuellement par **Farah Frikha** dans le cadre du cours *Mobile Development* (International School of Business, Sfax), avec l'accord de l'enseignante.
+Projet réalisé  par **Farah Frikha** dans le cadre du cours *Mobile Development* (International School of Business, Sfax)
 
 ## Fonctionnalités
 
@@ -14,15 +14,17 @@ Projet réalisé individuellement par **Farah Frikha** dans le cadre du cours *M
 - **Appui long** : ajouter ou retirer un lieu des favoris
 - **Double-tap** : marquer un lieu « à visiter en priorité »
 - **Glissement** (swipe) en mode liste : supprimer un lieu
-- Thème clair et sombre (selon les réglages de l'appareil)
 
 ## Écrans
 
 | Écran | Rôle | Navigation |
-|---|---|---|
-| `HomeScreen` | Grille ou liste des destinations, recherche, filtres | Tap sur une carte vers le détail ; bouton « Ajouter » vers le formulaire |
-| `DetailScreen` | Fiche d'une destination, favori, ouverture de la carte | Reçoit l'objet `Destination` ; retour avec `Navigator.pop` |
-| `AddDestinationScreen` | Formulaire de création d'un lieu | Renvoie la nouvelle `Destination` avec `Navigator.pop(context, destination)` |
+|---     |---|---|
+| `HomeScreen` | Grille ou liste des destinations, recherche, filtres |
+ Tap sur une carte vers le détail ; bouton « Ajouter » vers le formulaire |
+| `DetailScreen` | Fiche d'une destination, favori, ouverture de la carte
+ | Reçoit l'objet `Destination` ; retour avec `Navigator.pop` |
+| `AddDestinationScreen` | Formulaire de création d'un lieu | 
+Renvoie la nouvelle `Destination` avec `Navigator.pop(context, destination)` |
 
 ## Concepts Flutter utilisés
 
@@ -51,7 +53,7 @@ docs/            # Spécification, rapport d'intégration de l'IA, captures d'é
 ## Prérequis
 
 - Flutter SDK (Dart 3.13 ou supérieur)
-- Un navigateur Chrome, un émulateur Android ou un téléphone Android
+- Un navigateur Chrome
 
 ## Lancer le projet
 
@@ -61,8 +63,6 @@ cd travelmate
 flutter pub get
 flutter run -d chrome
 ```
-
-Pour Android, démarre un émulateur ou branche un téléphone, puis lance `flutter run`.
 
 ## Captures d'écran
 
