@@ -1,10 +1,8 @@
 #TravelMate : Document de spécification du projet
 	
-Auteure	Farah Frikha (projet individuel, validé par l'enseignante)
-Établissement	International School of Business (ISB), Sfax
-Cours	Mobile Development, LBI3
-Technologie	Flutter / Dart, Material 3
-Version	1.1 : 5 décembre 2026
+Auteure	Farah Frikha 
+ISB, SfaxCours	Mobile Development, LBI3
+
 1. Aperçu du projet (Project Overview)
 
 TravelMate est une application mobile Flutter qui aide un voyageur à découvrir, comparer, sélectionner et localiser des destinations depuis un seul endroit.
