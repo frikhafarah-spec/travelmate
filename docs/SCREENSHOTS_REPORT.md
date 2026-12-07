@@ -99,12 +99,4 @@ Ce document présente les écrans de l'application TravelMate, avec pour chacun 
 - Depuis l'écran de détail, le bouton « Ouvrir dans la carte » construit une URL Google Maps à partir des coordonnées de la destination (ou de son nom et pays pour un lieu ajouté par l'utilisateur) et l'ouvre avec `url_launcher`.
 - Si la carte ne peut pas être ouverte, un message d'erreur s'affiche.
 
----
 
-## 7. Plan de navigation
-
-```
-HomeScreen ──tap carte──────────> DetailScreen ──retour──> HomeScreen
-HomeScreen ──bouton Ajouter─────> AddDestinationScreen ──Enregistrer (Destination)──> HomeScreen
-DetailScreen ──Ouvrir dans la carte──> Google Maps (externe)
-```
